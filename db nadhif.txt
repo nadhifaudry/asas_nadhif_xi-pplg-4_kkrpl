@@ -1,0 +1,782 @@
+LastSessions<|||>1<|||>db_ndhf
+LastActiveSession<|||>1<|||>db_ndhf
+ColWidths_connform.ListSessions<|||>1<|||>163,50,50,50,50,50,10
+ColsVisible_connform.ListSessions<|||>1<|||>0,1,4,6
+ColPositions_connform.ListSessions<|||>1<|||>0,1,2,3,4,5,6
+ColSort_connform.ListSessions<|||>1<|||>1,0
+MainWinOnMonitor<|||>3<|||>0
+ColWidths_MainForm.ListDatabases<|||>1<|||>150,80,50,50,50,50,50,50,50,50,120
+ColsVisible_MainForm.ListDatabases<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10
+ColPositions_MainForm.ListDatabases<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10
+ColSort_MainForm.ListDatabases<|||>1<|||>0,0
+ColWidths_MainForm.ListVariables<|||>1<|||>160,200,428
+ColsVisible_MainForm.ListVariables<|||>1<|||>0,1,2
+ColPositions_MainForm.ListVariables<|||>1<|||>0,1,2
+ColSort_MainForm.ListVariables<|||>1<|||>0,0
+ColWidths_MainForm.ListStatus<|||>1<|||>160,428,100,100
+ColsVisible_MainForm.ListStatus<|||>1<|||>0,1,2,3
+ColPositions_MainForm.ListStatus<|||>1<|||>0,1,2,3
+ColSort_MainForm.ListStatus<|||>1<|||>0,0
+ColWidths_MainForm.ListProcesses<|||>1<|||>70,80,80,80,80,50,50,298
+ColsVisible_MainForm.ListProcesses<|||>1<|||>0,1,2,3,4,5,6,7
+ColPositions_MainForm.ListProcesses<|||>1<|||>0,1,2,3,4,5,6,7
+ColSort_MainForm.ListProcesses<|||>1<|||>0,1
+ColWidths_MainForm.ListCommandStats<|||>1<|||>120,100,100,100,368
+ColsVisible_MainForm.ListCommandStats<|||>1<|||>0,1,2,3,4
+ColPositions_MainForm.ListCommandStats<|||>1<|||>0,1,2,3,4
+ColSort_MainForm.ListCommandStats<|||>1<|||>1,1
+ColWidths_MainForm.ListTables<|||>1<|||>120,70,70,120,120,70,100,50,70,70,70,70,70,90,120,70,70,70,50
+ColsVisible_MainForm.ListTables<|||>1<|||>0,1,2,3,4,5,6,18
+ColPositions_MainForm.ListTables<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18
+ColSort_MainForm.ListTables<|||>1<|||>0,0
+MainWinWidth<|||>3<|||>993
+MainWinHeight<|||>3<|||>525
+ColWidths_frmTableEditor.listColumns<|||>1<|||>25,100,154,90,60,65,50,117,130,140,100,100
+ColsVisible_frmTableEditor.listColumns<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10,11
+ColPositions_frmTableEditor.listColumns<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10,11
+ColSort_frmTableEditor.listColumns<|||>1<|||>-1,0
+ColWidths_frmTableEditor.treeIndexes<|||>1<|||>314,100,80,120
+ColsVisible_frmTableEditor.treeIndexes<|||>1<|||>0,1,2,3
+ColPositions_frmTableEditor.treeIndexes<|||>1<|||>0,1,2,3
+ColSort_frmTableEditor.treeIndexes<|||>1<|||>-1,0
+ColWidths_frmTableEditor.listForeignKeys<|||>1<|||>200,80,100,80,80,80
+ColsVisible_frmTableEditor.listForeignKeys<|||>1<|||>0,1,2,3,4,5
+ColPositions_frmTableEditor.listForeignKeys<|||>1<|||>0,1,2,3,4,5
+ColSort_frmTableEditor.listForeignKeys<|||>1<|||>-1,0
+ColWidths_frmTableEditor.listCheckConstraints<|||>1<|||>200,420
+ColsVisible_frmTableEditor.listCheckConstraints<|||>1<|||>0,1
+ColPositions_frmTableEditor.listCheckConstraints<|||>1<|||>0,1
+ColSort_frmTableEditor.listCheckConstraints<|||>1<|||>-1,0
+MainWinMaximized<|||>3<|||>1
+DataFontSize<|||>3<|||>10
+ColWidths_frmInsertFiles.ListColumns<|||>1<|||>100,80,295
+ColsVisible_frmInsertFiles.ListColumns<|||>1<|||>0,1,2
+ColPositions_frmInsertFiles.ListColumns<|||>1<|||>0,1,2
+ColSort_frmInsertFiles.ListColumns<|||>1<|||>-1,0
+ColWidths_frmInsertFiles.ListFiles<|||>1<|||>325,70,80
+ColsVisible_frmInsertFiles.ListFiles<|||>1<|||>0,1,2
+ColPositions_frmInsertFiles.ListFiles<|||>1<|||>0,1,2
+ColSort_frmInsertFiles.ListFiles<|||>1<|||>0,0
+querymemoheight<|||>3<|||>100
+SessionManager_WindowLeft<|||>3<|||>684
+SessionManager_WindowTop<|||>3<|||>119
+CreateDbCollation<|||>1<|||>utf8mb4_0900_ai_ci
+PromptSaveFileOnTabClose<|||>3<|||>0
+sqloutheight<|||>3<|||>123
+MainWinLeft<|||>3<|||>607
+MainWinTop<|||>3<|||>0
+DisplayBLOBsAsText<|||>3<|||>0
+FindDialogSearchHistory<|||>1<|||>will.greenfelder@example.net<{{{><}}}>maryjane.schultz@example.org<{{{><}}}>
+DateTimeEditor_CursorPos_Type4<|||>3<|||>10
+FileDialogEncoding_MainForm<|||>3<|||>0
+ExportSQL_Filenames<|||>1<|||>C:\Users\rpspp\Downloads\jurusan.sql<{{{><}}}>C:\Users\rpspp\Downloads\db_pencatatan_transaksi_usaha_jasa.sql<{{{><}}}>
+ExportSQL_CreateDatabases<|||>3<|||>1
+ExportSQL_CreateTables<|||>3<|||>1
+ExportSQL_DataHow<|||>3<|||>2
+TabCloseOnDoubleClick<|||>3<|||>0
+FilterPanel<|||>3<|||>0
+SQLFile0<|||>1<|||>C:\laragon\bin\heidisql\Backups\query-tab-2026-09-16_09-08-20-087.sql
+SQLFile1<|||>1<|||>C:\Users\rpspp\Downloads\db_pencatatan_transaksi_usaha_jasa.sql
+SQLFile2<|||>1<|||>C:\laragon\bin\heidisql\Backups\query-tab-2025-11-09_22-27-02-198.sql
+SQLFile3<|||>1<|||>C:\laragon\bin\heidisql\Backups\query-tab-2025-11-09_21-05-13-821.sql
+Servers\adha\SessionCreated<|||>1<|||>2026-09-21 08:40:09
+Servers\adha\Host<|||>1<|||>127.0.0.1
+Servers\adha\WindowsAuth<|||>3<|||>0
+Servers\adha\CleartextPluginEnabled<|||>3<|||>0
+Servers\adha\User<|||>1<|||>root
+Servers\adha\Password<|||>1<|||>6
+Servers\adha\LoginPrompt<|||>3<|||>0
+Servers\adha\Port<|||>1<|||>3306
+Servers\adha\NetType<|||>3<|||>0
+Servers\adha\Compressed<|||>3<|||>0
+Servers\adha\LocalTimeZone<|||>3<|||>0
+Servers\adha\QueryTimeout<|||>3<|||>30
+Servers\adha\KeepAlive<|||>3<|||>20
+Servers\adha\FullTableStatus<|||>3<|||>1
+Servers\adha\Databases<|||>1<|||>adha;laravel_anggraeni
+Servers\adha\Library<|||>1<|||>libmariadb.dll
+Servers\adha\Comment<|||>1<|||>
+Servers\adha\StartupScriptFilename<|||>1<|||>
+Servers\adha\TreeBackground<|||>3<|||>536870911
+Servers\adha\SshExecutable<|||>1<|||>plink.exe
+Servers\adha\SSHtunnelHost<|||>1<|||>
+Servers\adha\SSHtunnelHostPort<|||>3<|||>22
+Servers\adha\SSHtunnelUser<|||>1<|||>
+Servers\adha\SSHtunnelPassword<|||>1<|||>3
+Servers\adha\SSHtunnelTimeout<|||>3<|||>4
+Servers\adha\SSHtunnelPrivateKey<|||>1<|||>
+Servers\adha\SSHtunnelPort<|||>3<|||>3307
+Servers\adha\SSL_Active<|||>3<|||>0
+Servers\adha\SSL_Key<|||>1<|||>
+Servers\adha\SSL_Cert<|||>1<|||>
+Servers\adha\SSL_CA<|||>1<|||>
+Servers\adha\SSL_Cipher<|||>1<|||>
+Servers\adha\IgnoreDatabasePattern<|||>1<|||>
+Servers\adha\LogFileDdl<|||>3<|||>0
+Servers\adha\LogFileDml<|||>3<|||>0
+Servers\adha\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\adha\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\adha\ConnectCount<|||>3<|||>15
+Servers\adha\ServerVersion<|||>3<|||>80030
+Servers\adha\LastConnect<|||>1<|||>2026-10-15 09:43:03
+Servers\adha\lastUsedDB<|||>1<|||>laravel_anggraeni
+Servers\adha\RefusedCount<|||>3<|||>2
+Servers\adha\pos_jay24|users\Sort<|||>1<|||>1_email|
+Servers\adha\QueryHistory\1<|||>1<|||>2026-10-15 09:13:24|adha|16|CREATE DATABASE laravel_anggraeni;
+Servers\DB_Dzulfikar\SessionCreated<|||>1<|||>2026-12-02 09:21:01
+Servers\DB_Dzulfikar\Host<|||>1<|||>127.0.0.1
+Servers\DB_Dzulfikar\WindowsAuth<|||>3<|||>0
+Servers\DB_Dzulfikar\CleartextPluginEnabled<|||>3<|||>0
+Servers\DB_Dzulfikar\User<|||>1<|||>root
+Servers\DB_Dzulfikar\Password<|||>1<|||>5
+Servers\DB_Dzulfikar\LoginPrompt<|||>3<|||>0
+Servers\DB_Dzulfikar\Port<|||>1<|||>3306
+Servers\DB_Dzulfikar\NetType<|||>3<|||>0
+Servers\DB_Dzulfikar\Compressed<|||>3<|||>0
+Servers\DB_Dzulfikar\LocalTimeZone<|||>3<|||>0
+Servers\DB_Dzulfikar\QueryTimeout<|||>3<|||>30
+Servers\DB_Dzulfikar\KeepAlive<|||>3<|||>20
+Servers\DB_Dzulfikar\FullTableStatus<|||>3<|||>1
+Servers\DB_Dzulfikar\Databases<|||>1<|||>tbl_siswa;tbl_guru
+Servers\DB_Dzulfikar\Library<|||>1<|||>libmariadb.dll
+Servers\DB_Dzulfikar\Comment<|||>1<|||>
+Servers\DB_Dzulfikar\StartupScriptFilename<|||>1<|||>
+Servers\DB_Dzulfikar\TreeBackground<|||>3<|||>536870911
+Servers\DB_Dzulfikar\SshExecutable<|||>1<|||>plink.exe
+Servers\DB_Dzulfikar\SSHtunnelHost<|||>1<|||>
+Servers\DB_Dzulfikar\SSHtunnelHostPort<|||>3<|||>22
+Servers\DB_Dzulfikar\SSHtunnelUser<|||>1<|||>
+Servers\DB_Dzulfikar\SSHtunnelPassword<|||>1<|||>9
+Servers\DB_Dzulfikar\SSHtunnelTimeout<|||>3<|||>4
+Servers\DB_Dzulfikar\SSHtunnelPrivateKey<|||>1<|||>
+Servers\DB_Dzulfikar\SSHtunnelPort<|||>3<|||>3307
+Servers\DB_Dzulfikar\SSL_Active<|||>3<|||>0
+Servers\DB_Dzulfikar\SSL_Key<|||>1<|||>
+Servers\DB_Dzulfikar\SSL_Cert<|||>1<|||>
+Servers\DB_Dzulfikar\SSL_CA<|||>1<|||>
+Servers\DB_Dzulfikar\SSL_Cipher<|||>1<|||>
+Servers\DB_Dzulfikar\IgnoreDatabasePattern<|||>1<|||>
+Servers\DB_Dzulfikar\LogFileDdl<|||>3<|||>0
+Servers\DB_Dzulfikar\LogFileDml<|||>3<|||>0
+Servers\DB_Dzulfikar\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\DB_Dzulfikar\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\DB_Dzulfikar\ConnectCount<|||>3<|||>5
+Servers\DB_Dzulfikar\ServerVersion<|||>3<|||>80030
+Servers\DB_Dzulfikar\LastConnect<|||>1<|||>2026-12-02 09:54:56
+Servers\DB_Dzulfikar\lastUsedDB<|||>1<|||>tbl_siswa
+Servers\db_ndhf\SessionCreated<|||>1<|||>2026-12-02 12:37:28
+Servers\db_ndhf\Host<|||>1<|||>127.0.0.1
+Servers\db_ndhf\WindowsAuth<|||>3<|||>0
+Servers\db_ndhf\CleartextPluginEnabled<|||>3<|||>0
+Servers\db_ndhf\User<|||>1<|||>root
+Servers\db_ndhf\Password<|||>1<|||>7
+Servers\db_ndhf\LoginPrompt<|||>3<|||>0
+Servers\db_ndhf\Port<|||>1<|||>3306
+Servers\db_ndhf\NetType<|||>3<|||>0
+Servers\db_ndhf\Compressed<|||>3<|||>0
+Servers\db_ndhf\LocalTimeZone<|||>3<|||>0
+Servers\db_ndhf\QueryTimeout<|||>3<|||>30
+Servers\db_ndhf\KeepAlive<|||>3<|||>20
+Servers\db_ndhf\FullTableStatus<|||>3<|||>1
+Servers\db_ndhf\Databases<|||>1<|||>
+Servers\db_ndhf\Library<|||>1<|||>libmariadb.dll
+Servers\db_ndhf\Comment<|||>1<|||>
+Servers\db_ndhf\StartupScriptFilename<|||>1<|||>
+Servers\db_ndhf\TreeBackground<|||>3<|||>536870911
+Servers\db_ndhf\SshExecutable<|||>1<|||>
+Servers\db_ndhf\SSHtunnelHost<|||>1<|||>
+Servers\db_ndhf\SSHtunnelHostPort<|||>3<|||>22
+Servers\db_ndhf\SSHtunnelUser<|||>1<|||>
+Servers\db_ndhf\SSHtunnelPassword<|||>1<|||>6
+Servers\db_ndhf\SSHtunnelTimeout<|||>3<|||>4
+Servers\db_ndhf\SSHtunnelPrivateKey<|||>1<|||>
+Servers\db_ndhf\SSHtunnelPort<|||>3<|||>3307
+Servers\db_ndhf\SSL_Active<|||>3<|||>0
+Servers\db_ndhf\SSL_Key<|||>1<|||>
+Servers\db_ndhf\SSL_Cert<|||>1<|||>
+Servers\db_ndhf\SSL_CA<|||>1<|||>
+Servers\db_ndhf\SSL_Cipher<|||>1<|||>
+Servers\db_ndhf\IgnoreDatabasePattern<|||>1<|||>
+Servers\db_ndhf\LogFileDdl<|||>3<|||>0
+Servers\db_ndhf\LogFileDml<|||>3<|||>0
+Servers\db_ndhf\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\db_ndhf\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\db_ndhf\ConnectCount<|||>3<|||>1
+Servers\db_ndhf\ServerVersion<|||>3<|||>80030
+Servers\db_ndhf\LastConnect<|||>1<|||>2026-12-02 13:07:47
+Servers\db_ndhf\lastUsedDB<|||>1<|||>db_jurusan ndhf
+Servers\laravel_zahraenf\SessionCreated<|||>1<|||>2026-11-17 12:08:57
+Servers\laravel_zahraenf\Host<|||>1<|||>127.0.0.1
+Servers\laravel_zahraenf\WindowsAuth<|||>3<|||>0
+Servers\laravel_zahraenf\CleartextPluginEnabled<|||>3<|||>0
+Servers\laravel_zahraenf\User<|||>1<|||>root
+Servers\laravel_zahraenf\Password<|||>1<|||>9
+Servers\laravel_zahraenf\LoginPrompt<|||>3<|||>0
+Servers\laravel_zahraenf\Port<|||>1<|||>3306
+Servers\laravel_zahraenf\NetType<|||>3<|||>0
+Servers\laravel_zahraenf\Compressed<|||>3<|||>0
+Servers\laravel_zahraenf\LocalTimeZone<|||>3<|||>0
+Servers\laravel_zahraenf\QueryTimeout<|||>3<|||>30
+Servers\laravel_zahraenf\KeepAlive<|||>3<|||>20
+Servers\laravel_zahraenf\FullTableStatus<|||>3<|||>1
+Servers\laravel_zahraenf\Databases<|||>1<|||>laravel_zahraenf
+Servers\laravel_zahraenf\Library<|||>1<|||>libmariadb.dll
+Servers\laravel_zahraenf\Comment<|||>1<|||>
+Servers\laravel_zahraenf\StartupScriptFilename<|||>1<|||>
+Servers\laravel_zahraenf\TreeBackground<|||>3<|||>536870911
+Servers\laravel_zahraenf\SshExecutable<|||>1<|||>plink.exe
+Servers\laravel_zahraenf\SSHtunnelHost<|||>1<|||>
+Servers\laravel_zahraenf\SSHtunnelHostPort<|||>3<|||>22
+Servers\laravel_zahraenf\SSHtunnelUser<|||>1<|||>
+Servers\laravel_zahraenf\SSHtunnelPassword<|||>1<|||>8
+Servers\laravel_zahraenf\SSHtunnelTimeout<|||>3<|||>4
+Servers\laravel_zahraenf\SSHtunnelPrivateKey<|||>1<|||>
+Servers\laravel_zahraenf\SSHtunnelPort<|||>3<|||>3307
+Servers\laravel_zahraenf\SSL_Active<|||>3<|||>0
+Servers\laravel_zahraenf\SSL_Key<|||>1<|||>
+Servers\laravel_zahraenf\SSL_Cert<|||>1<|||>
+Servers\laravel_zahraenf\SSL_CA<|||>1<|||>
+Servers\laravel_zahraenf\SSL_Cipher<|||>1<|||>
+Servers\laravel_zahraenf\IgnoreDatabasePattern<|||>1<|||>
+Servers\laravel_zahraenf\LogFileDdl<|||>3<|||>0
+Servers\laravel_zahraenf\LogFileDml<|||>3<|||>0
+Servers\laravel_zahraenf\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\laravel_zahraenf\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\laravel_zahraenf\ConnectCount<|||>3<|||>9
+Servers\laravel_zahraenf\ServerVersion<|||>3<|||>80030
+Servers\laravel_zahraenf\LastConnect<|||>1<|||>2026-11-27 09:55:01
+Servers\laravel_zahraenf\lastUsedDB<|||>1<|||>laravel_zahraenf
+Servers\laravel_zahraenf\FavoriteObjects<|||>1<|||>laravel_zahraenf||job_batches<{{{><}}}>
+Servers\nadhif\SessionCreated<|||>1<|||>2026-12-02 11:32:04
+Servers\nadhif\Host<|||>1<|||>127.0.0.1
+Servers\nadhif\WindowsAuth<|||>3<|||>0
+Servers\nadhif\CleartextPluginEnabled<|||>3<|||>0
+Servers\nadhif\User<|||>1<|||>root
+Servers\nadhif\Password<|||>1<|||>2
+Servers\nadhif\LoginPrompt<|||>3<|||>0
+Servers\nadhif\Port<|||>1<|||>3306
+Servers\nadhif\NetType<|||>3<|||>0
+Servers\nadhif\Compressed<|||>3<|||>0
+Servers\nadhif\LocalTimeZone<|||>3<|||>0
+Servers\nadhif\QueryTimeout<|||>3<|||>30
+Servers\nadhif\KeepAlive<|||>3<|||>20
+Servers\nadhif\FullTableStatus<|||>3<|||>1
+Servers\nadhif\Databases<|||>1<|||>
+Servers\nadhif\Library<|||>1<|||>libmariadb.dll
+Servers\nadhif\Comment<|||>1<|||>
+Servers\nadhif\StartupScriptFilename<|||>1<|||>
+Servers\nadhif\TreeBackground<|||>3<|||>536870911
+Servers\nadhif\SshExecutable<|||>1<|||>
+Servers\nadhif\SSHtunnelHost<|||>1<|||>
+Servers\nadhif\SSHtunnelHostPort<|||>3<|||>22
+Servers\nadhif\SSHtunnelUser<|||>1<|||>
+Servers\nadhif\SSHtunnelPassword<|||>1<|||>7
+Servers\nadhif\SSHtunnelTimeout<|||>3<|||>4
+Servers\nadhif\SSHtunnelPrivateKey<|||>1<|||>
+Servers\nadhif\SSHtunnelPort<|||>3<|||>3307
+Servers\nadhif\SSL_Active<|||>3<|||>0
+Servers\nadhif\SSL_Key<|||>1<|||>
+Servers\nadhif\SSL_Cert<|||>1<|||>
+Servers\nadhif\SSL_CA<|||>1<|||>
+Servers\nadhif\SSL_Cipher<|||>1<|||>
+Servers\nadhif\IgnoreDatabasePattern<|||>1<|||>
+Servers\nadhif\LogFileDdl<|||>3<|||>0
+Servers\nadhif\LogFileDml<|||>3<|||>0
+Servers\nadhif\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\nadhif\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\nadhif\ConnectCount<|||>3<|||>3
+Servers\nadhif\ServerVersion<|||>3<|||>80030
+Servers\nadhif\LastConnect<|||>1<|||>2026-12-02 12:39:18
+Servers\nadhif\lastUsedDB<|||>1<|||>db_jurusan ndhf
+Servers\pos_ken\SessionCreated<|||>1<|||>2026-09-11 09:54:57
+Servers\pos_ken\Host<|||>1<|||>127.0.0.1
+Servers\pos_ken\WindowsAuth<|||>3<|||>0
+Servers\pos_ken\CleartextPluginEnabled<|||>3<|||>0
+Servers\pos_ken\User<|||>1<|||>root
+Servers\pos_ken\Password<|||>1<|||>4
+Servers\pos_ken\LoginPrompt<|||>3<|||>0
+Servers\pos_ken\Port<|||>1<|||>3306
+Servers\pos_ken\NetType<|||>3<|||>0
+Servers\pos_ken\Compressed<|||>3<|||>0
+Servers\pos_ken\LocalTimeZone<|||>3<|||>0
+Servers\pos_ken\QueryTimeout<|||>3<|||>30
+Servers\pos_ken\KeepAlive<|||>3<|||>20
+Servers\pos_ken\FullTableStatus<|||>3<|||>1
+Servers\pos_ken\Databases<|||>1<|||>
+Servers\pos_ken\Library<|||>1<|||>libmariadb.dll
+Servers\pos_ken\Comment<|||>1<|||>
+Servers\pos_ken\StartupScriptFilename<|||>1<|||>
+Servers\pos_ken\TreeBackground<|||>3<|||>536870911
+Servers\pos_ken\SshExecutable<|||>1<|||>plink.exe
+Servers\pos_ken\SSHtunnelHost<|||>1<|||>
+Servers\pos_ken\SSHtunnelHostPort<|||>3<|||>22
+Servers\pos_ken\SSHtunnelUser<|||>1<|||>
+Servers\pos_ken\SSHtunnelPassword<|||>1<|||>2
+Servers\pos_ken\SSHtunnelTimeout<|||>3<|||>4
+Servers\pos_ken\SSHtunnelPrivateKey<|||>1<|||>
+Servers\pos_ken\SSHtunnelPort<|||>3<|||>3307
+Servers\pos_ken\SSL_Active<|||>3<|||>0
+Servers\pos_ken\SSL_Key<|||>1<|||>
+Servers\pos_ken\SSL_Cert<|||>1<|||>
+Servers\pos_ken\SSL_CA<|||>1<|||>
+Servers\pos_ken\SSL_Cipher<|||>1<|||>
+Servers\pos_ken\IgnoreDatabasePattern<|||>1<|||>
+Servers\pos_ken\LogFileDdl<|||>3<|||>0
+Servers\pos_ken\LogFileDml<|||>3<|||>0
+Servers\pos_ken\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\pos_ken\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\pos_ken\ConnectCount<|||>3<|||>4
+Servers\pos_ken\ServerVersion<|||>3<|||>80030
+Servers\pos_ken\LastConnect<|||>1<|||>2026-10-15 13:41:44
+Servers\pos_ken\RefusedCount<|||>3<|||>1
+Servers\Unnamed\SessionCreated<|||>1<|||>2026-09-07 09:52:18
+Servers\Unnamed\Host<|||>1<|||>127.0.0.1
+Servers\Unnamed\WindowsAuth<|||>3<|||>0
+Servers\Unnamed\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed\User<|||>1<|||>root
+Servers\Unnamed\Password<|||>1<|||>1
+Servers\Unnamed\LoginPrompt<|||>3<|||>0
+Servers\Unnamed\Port<|||>1<|||>3306
+Servers\Unnamed\NetType<|||>3<|||>0
+Servers\Unnamed\Compressed<|||>3<|||>0
+Servers\Unnamed\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed\QueryTimeout<|||>3<|||>30
+Servers\Unnamed\KeepAlive<|||>3<|||>20
+Servers\Unnamed\FullTableStatus<|||>3<|||>1
+Servers\Unnamed\Databases<|||>1<|||>pos_k
+Servers\Unnamed\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed\Comment<|||>1<|||>
+Servers\Unnamed\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed\SshExecutable<|||>1<|||>plink.exe
+Servers\Unnamed\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed\SSHtunnelPassword<|||>1<|||>3
+Servers\Unnamed\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed\SSL_Active<|||>3<|||>0
+Servers\Unnamed\SSL_Key<|||>1<|||>
+Servers\Unnamed\SSL_Cert<|||>1<|||>
+Servers\Unnamed\SSL_CA<|||>1<|||>
+Servers\Unnamed\SSL_Cipher<|||>1<|||>
+Servers\Unnamed\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed\LogFileDdl<|||>3<|||>0
+Servers\Unnamed\LogFileDml<|||>3<|||>0
+Servers\Unnamed\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed\RefusedCount<|||>3<|||>4
+Servers\Unnamed\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\Unnamed\ConnectCount<|||>3<|||>2
+Servers\Unnamed\ServerVersion<|||>3<|||>80030
+Servers\Unnamed\LastConnect<|||>1<|||>2026-09-09 12:33:54
+Servers\Unnamed\lastUsedDB<|||>1<|||>
+Servers\Unnamed-1\SessionCreated<|||>1<|||>2026-09-09 12:34:08
+Servers\Unnamed-1\Host<|||>1<|||>127.0.0.1
+Servers\Unnamed-1\WindowsAuth<|||>3<|||>0
+Servers\Unnamed-1\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed-1\User<|||>1<|||>root
+Servers\Unnamed-1\Password<|||>1<|||>3
+Servers\Unnamed-1\LoginPrompt<|||>3<|||>0
+Servers\Unnamed-1\Port<|||>1<|||>3306
+Servers\Unnamed-1\NetType<|||>3<|||>0
+Servers\Unnamed-1\Compressed<|||>3<|||>0
+Servers\Unnamed-1\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed-1\QueryTimeout<|||>3<|||>30
+Servers\Unnamed-1\KeepAlive<|||>3<|||>20
+Servers\Unnamed-1\FullTableStatus<|||>3<|||>1
+Servers\Unnamed-1\Databases<|||>1<|||>laravel_sitinur
+Servers\Unnamed-1\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed-1\Comment<|||>1<|||>
+Servers\Unnamed-1\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed-1\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed-1\SshExecutable<|||>1<|||>plink.exe
+Servers\Unnamed-1\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed-1\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed-1\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed-1\SSHtunnelPassword<|||>1<|||>7
+Servers\Unnamed-1\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed-1\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed-1\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed-1\SSL_Active<|||>3<|||>0
+Servers\Unnamed-1\SSL_Key<|||>1<|||>
+Servers\Unnamed-1\SSL_Cert<|||>1<|||>
+Servers\Unnamed-1\SSL_CA<|||>1<|||>
+Servers\Unnamed-1\SSL_Cipher<|||>1<|||>
+Servers\Unnamed-1\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed-1\LogFileDdl<|||>3<|||>0
+Servers\Unnamed-1\LogFileDml<|||>3<|||>0
+Servers\Unnamed-1\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed-1\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\Unnamed-1\ConnectCount<|||>3<|||>13
+Servers\Unnamed-1\ServerVersion<|||>3<|||>80030
+Servers\Unnamed-1\LastConnect<|||>1<|||>2026-10-22 13:26:06
+Servers\Unnamed-1\lastUsedDB<|||>1<|||>laravel_sitinur
+Servers\Unnamed-1\RefusedCount<|||>3<|||>6
+Servers\Unnamed-1\QueryHistory\1<|||>1<|||>2026-10-15 13:43:44|apk_posdian|0|CREATE DATABASE laravel_sitinur
+Servers\Unnamed-2\SessionCreated<|||>1<|||>2026-09-10 10:59:40
+Servers\Unnamed-2\Host<|||>1<|||>127.0.0.1
+Servers\Unnamed-2\WindowsAuth<|||>3<|||>0
+Servers\Unnamed-2\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed-2\User<|||>1<|||>root
+Servers\Unnamed-2\Password<|||>1<|||>9
+Servers\Unnamed-2\LoginPrompt<|||>3<|||>0
+Servers\Unnamed-2\Port<|||>1<|||>3306
+Servers\Unnamed-2\NetType<|||>3<|||>0
+Servers\Unnamed-2\Compressed<|||>3<|||>0
+Servers\Unnamed-2\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed-2\QueryTimeout<|||>3<|||>30
+Servers\Unnamed-2\KeepAlive<|||>3<|||>20
+Servers\Unnamed-2\FullTableStatus<|||>3<|||>1
+Servers\Unnamed-2\Databases<|||>1<|||>laravel_devani;
+Servers\Unnamed-2\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed-2\Comment<|||>1<|||>
+Servers\Unnamed-2\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed-2\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed-2\SshExecutable<|||>1<|||>plink.exe
+Servers\Unnamed-2\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed-2\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed-2\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed-2\SSHtunnelPassword<|||>1<|||>5
+Servers\Unnamed-2\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed-2\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed-2\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed-2\SSL_Active<|||>3<|||>0
+Servers\Unnamed-2\SSL_Key<|||>1<|||>
+Servers\Unnamed-2\SSL_Cert<|||>1<|||>
+Servers\Unnamed-2\SSL_CA<|||>1<|||>
+Servers\Unnamed-2\SSL_Cipher<|||>1<|||>
+Servers\Unnamed-2\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed-2\LogFileDdl<|||>3<|||>0
+Servers\Unnamed-2\LogFileDml<|||>3<|||>0
+Servers\Unnamed-2\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed-2\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\Unnamed-2\ConnectCount<|||>3<|||>10
+Servers\Unnamed-2\ServerVersion<|||>3<|||>80030
+Servers\Unnamed-2\LastConnect<|||>1<|||>2026-10-22 13:42:48
+Servers\Unnamed-2\lastUsedDB<|||>1<|||>laravel_devani
+Servers\Unnamed-2\QueryHistory\1<|||>1<|||>2026-10-15 13:55:00|pos_kencana|0|CREATE DATABASE laravel_devani;
+Servers\Unnamed-3\SessionCreated<|||>1<|||>2026-09-10 13:39:26
+Servers\Unnamed-3\Host<|||>1<|||>127.0.0.1
+Servers\Unnamed-3\WindowsAuth<|||>3<|||>0
+Servers\Unnamed-3\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed-3\User<|||>1<|||>root
+Servers\Unnamed-3\Password<|||>1<|||>4
+Servers\Unnamed-3\LoginPrompt<|||>3<|||>0
+Servers\Unnamed-3\Port<|||>1<|||>3306
+Servers\Unnamed-3\NetType<|||>3<|||>0
+Servers\Unnamed-3\Compressed<|||>3<|||>0
+Servers\Unnamed-3\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed-3\QueryTimeout<|||>3<|||>30
+Servers\Unnamed-3\KeepAlive<|||>3<|||>20
+Servers\Unnamed-3\FullTableStatus<|||>3<|||>1
+Servers\Unnamed-3\Databases<|||>1<|||>laravel_disya
+Servers\Unnamed-3\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed-3\Comment<|||>1<|||>
+Servers\Unnamed-3\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed-3\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed-3\SshExecutable<|||>1<|||>plink.exe
+Servers\Unnamed-3\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed-3\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed-3\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed-3\SSHtunnelPassword<|||>1<|||>5
+Servers\Unnamed-3\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed-3\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed-3\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed-3\SSL_Active<|||>3<|||>0
+Servers\Unnamed-3\SSL_Key<|||>1<|||>
+Servers\Unnamed-3\SSL_Cert<|||>1<|||>
+Servers\Unnamed-3\SSL_CA<|||>1<|||>
+Servers\Unnamed-3\SSL_Cipher<|||>1<|||>
+Servers\Unnamed-3\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed-3\LogFileDdl<|||>3<|||>0
+Servers\Unnamed-3\LogFileDml<|||>3<|||>0
+Servers\Unnamed-3\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed-3\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\Unnamed-3\ConnectCount<|||>3<|||>3
+Servers\Unnamed-3\ServerVersion<|||>3<|||>80030
+Servers\Unnamed-3\LastConnect<|||>1<|||>2026-10-22 14:05:13
+Servers\Unnamed-3\lastUsedDB<|||>1<|||>laravel_disya
+Servers\Unnamed-3\QueryHistory\1<|||>1<|||>2026-10-15 14:00:36||0|CREATE DATABASE laravel_disya;
+Servers\Unnamed-4\SessionCreated<|||>1<|||>2026-09-11 10:19:55
+Servers\Unnamed-4\Host<|||>1<|||>127.0.0.1
+Servers\Unnamed-4\WindowsAuth<|||>3<|||>0
+Servers\Unnamed-4\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed-4\User<|||>1<|||>root
+Servers\Unnamed-4\Password<|||>1<|||>1
+Servers\Unnamed-4\LoginPrompt<|||>3<|||>0
+Servers\Unnamed-4\Port<|||>1<|||>3306
+Servers\Unnamed-4\NetType<|||>3<|||>0
+Servers\Unnamed-4\Compressed<|||>3<|||>0
+Servers\Unnamed-4\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed-4\QueryTimeout<|||>3<|||>30
+Servers\Unnamed-4\KeepAlive<|||>3<|||>20
+Servers\Unnamed-4\FullTableStatus<|||>3<|||>1
+Servers\Unnamed-4\Databases<|||>1<|||>pos_safa
+Servers\Unnamed-4\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed-4\Comment<|||>1<|||>
+Servers\Unnamed-4\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed-4\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed-4\SshExecutable<|||>1<|||>plink.exe
+Servers\Unnamed-4\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed-4\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed-4\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed-4\SSHtunnelPassword<|||>1<|||>6
+Servers\Unnamed-4\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed-4\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed-4\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed-4\SSL_Active<|||>3<|||>0
+Servers\Unnamed-4\SSL_Key<|||>1<|||>
+Servers\Unnamed-4\SSL_Cert<|||>1<|||>
+Servers\Unnamed-4\SSL_CA<|||>1<|||>
+Servers\Unnamed-4\SSL_Cipher<|||>1<|||>
+Servers\Unnamed-4\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed-4\LogFileDdl<|||>3<|||>0
+Servers\Unnamed-4\LogFileDml<|||>3<|||>0
+Servers\Unnamed-4\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed-4\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\Unnamed-4\ConnectCount<|||>3<|||>4
+Servers\Unnamed-4\ServerVersion<|||>3<|||>80030
+Servers\Unnamed-4\LastConnect<|||>1<|||>2026-09-11 12:54:24
+Servers\Unnamed-4\lastUsedDB<|||>1<|||>pos_safa
+Servers\Unnamed-5\SessionCreated<|||>1<|||>2026-09-16 09:08:22
+Servers\Unnamed-5\Host<|||>1<|||>127.0.0.1
+Servers\Unnamed-5\WindowsAuth<|||>3<|||>0
+Servers\Unnamed-5\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed-5\User<|||>1<|||>root
+Servers\Unnamed-5\Password<|||>1<|||>9
+Servers\Unnamed-5\LoginPrompt<|||>3<|||>0
+Servers\Unnamed-5\Port<|||>1<|||>3306
+Servers\Unnamed-5\NetType<|||>3<|||>0
+Servers\Unnamed-5\Compressed<|||>3<|||>0
+Servers\Unnamed-5\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed-5\QueryTimeout<|||>3<|||>30
+Servers\Unnamed-5\KeepAlive<|||>3<|||>20
+Servers\Unnamed-5\FullTableStatus<|||>3<|||>1
+Servers\Unnamed-5\Databases<|||>1<|||>ijay
+Servers\Unnamed-5\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed-5\Comment<|||>1<|||>
+Servers\Unnamed-5\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed-5\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed-5\SshExecutable<|||>1<|||>plink.exe
+Servers\Unnamed-5\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed-5\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed-5\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed-5\SSHtunnelPassword<|||>1<|||>7
+Servers\Unnamed-5\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed-5\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed-5\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed-5\SSL_Active<|||>3<|||>0
+Servers\Unnamed-5\SSL_Key<|||>1<|||>
+Servers\Unnamed-5\SSL_Cert<|||>1<|||>
+Servers\Unnamed-5\SSL_CA<|||>1<|||>
+Servers\Unnamed-5\SSL_Cipher<|||>1<|||>
+Servers\Unnamed-5\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed-5\LogFileDdl<|||>3<|||>0
+Servers\Unnamed-5\LogFileDml<|||>3<|||>0
+Servers\Unnamed-5\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed-5\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\Unnamed-5\ConnectCount<|||>3<|||>3
+Servers\Unnamed-5\ServerVersion<|||>3<|||>80030
+Servers\Unnamed-5\LastConnect<|||>1<|||>2026-09-16 10:16:57
+Servers\Unnamed-5\lastUsedDB<|||>1<|||>ijay
+Servers\Unnamed-6\SessionCreated<|||>1<|||>2026-09-16 10:36:59
+Servers\Unnamed-6\Host<|||>1<|||>127.0.0.1
+Servers\Unnamed-6\WindowsAuth<|||>3<|||>0
+Servers\Unnamed-6\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed-6\User<|||>1<|||>root
+Servers\Unnamed-6\Password<|||>1<|||>3
+Servers\Unnamed-6\LoginPrompt<|||>3<|||>0
+Servers\Unnamed-6\Port<|||>1<|||>3306
+Servers\Unnamed-6\NetType<|||>3<|||>0
+Servers\Unnamed-6\Compressed<|||>3<|||>0
+Servers\Unnamed-6\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed-6\QueryTimeout<|||>3<|||>30
+Servers\Unnamed-6\KeepAlive<|||>3<|||>20
+Servers\Unnamed-6\FullTableStatus<|||>3<|||>1
+Servers\Unnamed-6\Databases<|||>1<|||>pos_safa
+Servers\Unnamed-6\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed-6\Comment<|||>1<|||>
+Servers\Unnamed-6\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed-6\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed-6\SshExecutable<|||>1<|||>plink.exe
+Servers\Unnamed-6\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed-6\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed-6\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed-6\SSHtunnelPassword<|||>1<|||>6
+Servers\Unnamed-6\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed-6\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed-6\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed-6\SSL_Active<|||>3<|||>0
+Servers\Unnamed-6\SSL_Key<|||>1<|||>
+Servers\Unnamed-6\SSL_Cert<|||>1<|||>
+Servers\Unnamed-6\SSL_CA<|||>1<|||>
+Servers\Unnamed-6\SSL_Cipher<|||>1<|||>
+Servers\Unnamed-6\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed-6\LogFileDdl<|||>3<|||>0
+Servers\Unnamed-6\LogFileDml<|||>3<|||>0
+Servers\Unnamed-6\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed-6\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\Unnamed-6\ConnectCount<|||>3<|||>3
+Servers\Unnamed-6\ServerVersion<|||>3<|||>80030
+Servers\Unnamed-6\LastConnect<|||>1<|||>2026-09-16 11:28:06
+Servers\Unnamed-6\lastUsedDB<|||>1<|||>pos_safa
+Servers\Unnamed-7\SessionCreated<|||>1<|||>2026-09-22 12:33:51
+Servers\Unnamed-7\Host<|||>1<|||>127.0.0.1
+Servers\Unnamed-7\WindowsAuth<|||>3<|||>0
+Servers\Unnamed-7\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed-7\User<|||>1<|||>root
+Servers\Unnamed-7\Password<|||>1<|||>6
+Servers\Unnamed-7\LoginPrompt<|||>3<|||>0
+Servers\Unnamed-7\Port<|||>1<|||>3306
+Servers\Unnamed-7\NetType<|||>3<|||>0
+Servers\Unnamed-7\Compressed<|||>3<|||>0
+Servers\Unnamed-7\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed-7\QueryTimeout<|||>3<|||>30
+Servers\Unnamed-7\KeepAlive<|||>3<|||>20
+Servers\Unnamed-7\FullTableStatus<|||>3<|||>1
+Servers\Unnamed-7\Databases<|||>1<|||>apk_poshelmi
+Servers\Unnamed-7\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed-7\Comment<|||>1<|||>
+Servers\Unnamed-7\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed-7\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed-7\SshExecutable<|||>1<|||>
+Servers\Unnamed-7\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed-7\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed-7\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed-7\SSHtunnelPassword<|||>1<|||>2
+Servers\Unnamed-7\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed-7\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed-7\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed-7\SSL_Active<|||>3<|||>0
+Servers\Unnamed-7\SSL_Key<|||>1<|||>
+Servers\Unnamed-7\SSL_Cert<|||>1<|||>
+Servers\Unnamed-7\SSL_CA<|||>1<|||>
+Servers\Unnamed-7\SSL_Cipher<|||>1<|||>
+Servers\Unnamed-7\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed-7\LogFileDdl<|||>3<|||>0
+Servers\Unnamed-7\LogFileDml<|||>3<|||>0
+Servers\Unnamed-7\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\Unnamed-7\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\Unnamed-7\ConnectCount<|||>3<|||>2
+Servers\Unnamed-7\ServerVersion<|||>3<|||>80030
+Servers\Unnamed-7\LastConnect<|||>1<|||>2026-10-15 09:01:30
+Servers\Unnamed-7\lastUsedDB<|||>1<|||>
+Servers\Unnamed-8\SessionCreated<|||>1<|||>2026-11-17 12:08:01
+Servers\Unnamed-8\Host<|||>1<|||>127.0.0.1
+Servers\Unnamed-8\WindowsAuth<|||>3<|||>0
+Servers\Unnamed-8\CleartextPluginEnabled<|||>3<|||>0
+Servers\Unnamed-8\User<|||>1<|||>root
+Servers\Unnamed-8\Password<|||>1<|||>9
+Servers\Unnamed-8\LoginPrompt<|||>3<|||>0
+Servers\Unnamed-8\Port<|||>1<|||>3306
+Servers\Unnamed-8\NetType<|||>3<|||>0
+Servers\Unnamed-8\Compressed<|||>3<|||>0
+Servers\Unnamed-8\LocalTimeZone<|||>3<|||>0
+Servers\Unnamed-8\QueryTimeout<|||>3<|||>30
+Servers\Unnamed-8\KeepAlive<|||>3<|||>20
+Servers\Unnamed-8\FullTableStatus<|||>3<|||>1
+Servers\Unnamed-8\Databases<|||>1<|||>
+Servers\Unnamed-8\Library<|||>1<|||>libmariadb.dll
+Servers\Unnamed-8\Comment<|||>1<|||>
+Servers\Unnamed-8\StartupScriptFilename<|||>1<|||>
+Servers\Unnamed-8\TreeBackground<|||>3<|||>536870911
+Servers\Unnamed-8\SshExecutable<|||>1<|||>
+Servers\Unnamed-8\SSHtunnelHost<|||>1<|||>
+Servers\Unnamed-8\SSHtunnelHostPort<|||>3<|||>22
+Servers\Unnamed-8\SSHtunnelUser<|||>1<|||>
+Servers\Unnamed-8\SSHtunnelPassword<|||>1<|||>1
+Servers\Unnamed-8\SSHtunnelTimeout<|||>3<|||>4
+Servers\Unnamed-8\SSHtunnelPrivateKey<|||>1<|||>
+Servers\Unnamed-8\SSHtunnelPort<|||>3<|||>3307
+Servers\Unnamed-8\SSL_Active<|||>3<|||>0
+Servers\Unnamed-8\SSL_Key<|||>1<|||>
+Servers\Unnamed-8\SSL_Cert<|||>1<|||>
+Servers\Unnamed-8\SSL_CA<|||>1<|||>
+Servers\Unnamed-8\SSL_Cipher<|||>1<|||>
+Servers\Unnamed-8\IgnoreDatabasePattern<|||>1<|||>
+Servers\Unnamed-8\LogFileDdl<|||>3<|||>0
+Servers\Unnamed-8\LogFileDml<|||>3<|||>0
+Servers\Unnamed-8\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\XI PPLG 2\SessionCreated<|||>1<|||>2026-11-18 08:30:07
+Servers\XI PPLG 2\Host<|||>1<|||>127.0.0.1
+Servers\XI PPLG 2\WindowsAuth<|||>3<|||>0
+Servers\XI PPLG 2\CleartextPluginEnabled<|||>3<|||>0
+Servers\XI PPLG 2\User<|||>1<|||>root
+Servers\XI PPLG 2\Password<|||>1<|||>4
+Servers\XI PPLG 2\LoginPrompt<|||>3<|||>0
+Servers\XI PPLG 2\Port<|||>1<|||>3306
+Servers\XI PPLG 2\NetType<|||>3<|||>0
+Servers\XI PPLG 2\Compressed<|||>3<|||>0
+Servers\XI PPLG 2\LocalTimeZone<|||>3<|||>0
+Servers\XI PPLG 2\QueryTimeout<|||>3<|||>30
+Servers\XI PPLG 2\KeepAlive<|||>3<|||>20
+Servers\XI PPLG 2\FullTableStatus<|||>3<|||>1
+Servers\XI PPLG 2\Databases<|||>1<|||>
+Servers\XI PPLG 2\Library<|||>1<|||>libmariadb.dll
+Servers\XI PPLG 2\Comment<|||>1<|||>
+Servers\XI PPLG 2\StartupScriptFilename<|||>1<|||>
+Servers\XI PPLG 2\TreeBackground<|||>3<|||>536870911
+Servers\XI PPLG 2\SshExecutable<|||>1<|||>
+Servers\XI PPLG 2\SSHtunnelHost<|||>1<|||>
+Servers\XI PPLG 2\SSHtunnelHostPort<|||>3<|||>22
+Servers\XI PPLG 2\SSHtunnelUser<|||>1<|||>
+Servers\XI PPLG 2\SSHtunnelPassword<|||>1<|||>5
+Servers\XI PPLG 2\SSHtunnelTimeout<|||>3<|||>4
+Servers\XI PPLG 2\SSHtunnelPrivateKey<|||>1<|||>
+Servers\XI PPLG 2\SSHtunnelPort<|||>3<|||>3307
+Servers\XI PPLG 2\SSL_Active<|||>3<|||>0
+Servers\XI PPLG 2\SSL_Key<|||>1<|||>
+Servers\XI PPLG 2\SSL_Cert<|||>1<|||>
+Servers\XI PPLG 2\SSL_CA<|||>1<|||>
+Servers\XI PPLG 2\SSL_Cipher<|||>1<|||>
+Servers\XI PPLG 2\IgnoreDatabasePattern<|||>1<|||>
+Servers\XI PPLG 2\LogFileDdl<|||>3<|||>0
+Servers\XI PPLG 2\LogFileDml<|||>3<|||>0
+Servers\XI PPLG 2\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\XI PPLG 2\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\XI PPLG 2\ConnectCount<|||>3<|||>1
+Servers\XI PPLG 2\ServerVersion<|||>3<|||>80030
+Servers\XI PPLG 2\LastConnect<|||>1<|||>2026-11-18 08:30:27
+Servers\XI PPLG 2\lastUsedDB<|||>1<|||>db_aplikasi_pencatatan_usaha_jasa
+Servers\XI PPLG 4\SessionCreated<|||>1<|||>2026-11-13 10:51:04
+Servers\XI PPLG 4\Host<|||>1<|||>127.0.0.1
+Servers\XI PPLG 4\WindowsAuth<|||>3<|||>0
+Servers\XI PPLG 4\CleartextPluginEnabled<|||>3<|||>0
+Servers\XI PPLG 4\User<|||>1<|||>root
+Servers\XI PPLG 4\Password<|||>1<|||>3
+Servers\XI PPLG 4\LoginPrompt<|||>3<|||>0
+Servers\XI PPLG 4\Port<|||>1<|||>3306
+Servers\XI PPLG 4\NetType<|||>3<|||>0
+Servers\XI PPLG 4\Compressed<|||>3<|||>0
+Servers\XI PPLG 4\LocalTimeZone<|||>3<|||>0
+Servers\XI PPLG 4\QueryTimeout<|||>3<|||>30
+Servers\XI PPLG 4\KeepAlive<|||>3<|||>20
+Servers\XI PPLG 4\FullTableStatus<|||>3<|||>1
+Servers\XI PPLG 4\Databases<|||>1<|||>
+Servers\XI PPLG 4\Library<|||>1<|||>libmariadb.dll
+Servers\XI PPLG 4\Comment<|||>1<|||>
+Servers\XI PPLG 4\StartupScriptFilename<|||>1<|||>
+Servers\XI PPLG 4\TreeBackground<|||>3<|||>536870911
+Servers\XI PPLG 4\SshExecutable<|||>1<|||>
+Servers\XI PPLG 4\SSHtunnelHost<|||>1<|||>
+Servers\XI PPLG 4\SSHtunnelHostPort<|||>3<|||>22
+Servers\XI PPLG 4\SSHtunnelUser<|||>1<|||>
+Servers\XI PPLG 4\SSHtunnelPassword<|||>1<|||>6
+Servers\XI PPLG 4\SSHtunnelTimeout<|||>3<|||>4
+Servers\XI PPLG 4\SSHtunnelPrivateKey<|||>1<|||>
+Servers\XI PPLG 4\SSHtunnelPort<|||>3<|||>3307
+Servers\XI PPLG 4\SSL_Active<|||>3<|||>0
+Servers\XI PPLG 4\SSL_Key<|||>1<|||>
+Servers\XI PPLG 4\SSL_Cert<|||>1<|||>
+Servers\XI PPLG 4\SSL_CA<|||>1<|||>
+Servers\XI PPLG 4\SSL_Cipher<|||>1<|||>
+Servers\XI PPLG 4\IgnoreDatabasePattern<|||>1<|||>
+Servers\XI PPLG 4\LogFileDdl<|||>3<|||>0
+Servers\XI PPLG 4\LogFileDml<|||>3<|||>0
+Servers\XI PPLG 4\LogFilePath<|||>1<|||>C:\Users\rpspp\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
+Servers\XI PPLG 4\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
+Servers\XI PPLG 4\ConnectCount<|||>3<|||>3
+Servers\XI PPLG 4\ServerVersion<|||>3<|||>80030
+Servers\XI PPLG 4\LastConnect<|||>1<|||>2026-11-20 09:50:34
+Servers\XI PPLG 4\lastUsedDB<|||>1<|||>
